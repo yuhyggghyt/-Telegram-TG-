@@ -1,0 +1,50 @@
+﻿﻿[tg] 已连接 Telegram，进入监听状态
+Telegram 群关键词监听已启动： http://127.0.0.1:5678
+ * Serving Flask app 'app'
+ * Debug mode: off
+python.exe : WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI ser
+ver instead.
+所在位置 行:15 字符: 2352
++ ... M = 'dumb'; & "C:\Users\Administrator\AppData\Local\Programs\Python\P ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: This i...server instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ * Running on http://127.0.0.1:5678
+Press CTRL+C to quit
+127.0.0.1 - - [08/Dec/2026 22:20:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:20:08] "GET /api/messages?limit=200&after_id=11 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:20:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:21:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:21:08] "GET /api/messages?limit=200&after_id=11 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:22:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:22:08] "GET /api/messages?limit=200&after_id=11 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:23:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:23:08] "GET /api/messages?limit=200&after_id=11 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:24:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:24:08] "GET /api/messages?limit=200&after_id=12 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:24:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:25:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:25:08] "GET /api/messages?limit=200&after_id=13 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:26:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:26:08] "GET /api/messages?limit=200&after_id=13 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:27:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:27:08] "GET /api/messages?limit=200&after_id=13 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:28:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:28:08] "GET /api/messages?limit=200&after_id=13 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:28:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:29:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:29:08] "GET /api/messages?limit=200&after_id=14 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:30:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:30:08] "GET /api/messages?limit=200&after_id=15 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:31:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:31:08] "GET /api/messages?limit=200&after_id=16 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:32:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:32:08] "GET /api/messages?limit=200&after_id=18 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:32:08] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:33:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:33:08] "GET /api/messages?limit=200&after_id=18 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:34:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:34:08] "GET /api/messages?limit=200&after_id=19 HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:35:08] "GET /api/dashboard HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 22:35:08] "GET /api/messages?limit=200&after_id=21 HTTP/1.1" 200 -
